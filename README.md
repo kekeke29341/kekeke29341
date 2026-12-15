@@ -8,6 +8,20 @@
 
 自分で書いたものです。2014–2017 年の研究コードは、当時の実験の記録として残しています。本番システムとしては保守していません。カルテを扱うリポジトリの中身は、各 README にあるとおり模擬データです。
 
+### Physical AI・ロボティクス
+
+| リポジトリ | 内容 |
+|---|---|
+| [biospatial-os](https://github.com/kekeke29341/biospatial-os) | RGB-D 知覚とロボット操作のシミュレーション基盤（PyBullet / MuJoCo / Isaac Sim、模倣学習、監査ログ、ROS 2 向けインターフェース設計）。公開版 |
+| [robot_arms](https://github.com/kekeke29341/robot_arms) | USB ロボットアームの制御（プロトコル、トランスポート、シミュレータ、CLI、テスト） |
+| [DQN_surgery_operation](https://github.com/kekeke29341/DQN_surgery_operation) | 離散関節アクションのアーム到達タスクを DQN で学習する参照実装（NumPy） |
+
+### MLOps・データパイプライン
+
+| リポジトリ | 内容 |
+|---|---|
+| [Project14MLops](https://github.com/kekeke29341/Project14MLops) | 複数センサーの収集・時刻同期から、S3 / SageMaker 対応の学習・推論までのパイプライン |
+
 ### 論文
 
 論文ごとのリポジトリです。論文 PDF（ワークショップ論文 4 本は LaTeX 原稿付き）と、手法を読み解くための参照実装・テストを置いています。参照実装は合成データで動くもので、論文の実験データや数値の再現ではありません。
@@ -35,7 +49,6 @@
 |---|---|
 | [llm_rag_finetune_platform](https://github.com/kekeke29341/llm_rag_finetune_platform) | RAG 検索とファインチューン比較の Streamlit 試作 |
 | [rlhf](https://github.com/kekeke29341/rlhf) | RLHF と DPO の差を見るシミュレーション |
-| [Project14MLops](https://github.com/kekeke29341/Project14MLops) | 学習、パイプライン、監視の構成例 |
 | [titanic_fastapi](https://github.com/kekeke29341/titanic_fastapi) | Titanic 生存予測 API の試作 |
 
 ### 相場とブロックチェーンの試作
@@ -55,7 +68,7 @@
 - カルテと文書: [deepKarte](https://github.com/kekeke29341/deepKarte)、[generating_karte](https://github.com/kekeke29341/generating_karte)、[Login_Doctor_Karte](https://github.com/kekeke29341/Login_Doctor_Karte)
 - 画像特徴: [k-means](https://github.com/kekeke29341/k-means)、[nn_sift](https://github.com/kekeke29341/nn_sift)、[SIFT_Feature_for_eye_images](https://github.com/kekeke29341/SIFT_Feature_for_eye_images)、[Analyzing_Dermatology](https://github.com/kekeke29341/Analyzing_Dermatology)、[derm_demo](https://github.com/kekeke29341/derm_demo)、[Medical_Image_Mitosis_contest](https://github.com/kekeke29341/Medical_Image_Mitosis_contest)
 - ネットワークとオミックス: [hcc_1937](https://github.com/kekeke29341/hcc_1937)、[comparison](https://github.com/kekeke29341/comparison)、[heterogenity](https://github.com/kekeke29341/heterogenity)、[Network_compare](https://github.com/kekeke29341/Network_compare)、[Analysis_Metabolic_pathway](https://github.com/kekeke29341/Analysis_Metabolic_pathway)、[exome_analysis](https://github.com/kekeke29341/exome_analysis)、[dpl](https://github.com/kekeke29341/dpl)、[Gene_matched](https://github.com/kekeke29341/Gene_matched)、[hrs](https://github.com/kekeke29341/hrs)、[visualize_network](https://github.com/kekeke29341/visualize_network)
-- その他: [Modeling_cancer_stochastic-process](https://github.com/kekeke29341/Modeling_cancer_stochastic-process)、[DQN_surgery_operation](https://github.com/kekeke29341/DQN_surgery_operation)、[robot_arms](https://github.com/kekeke29341/robot_arms)、[RecordConversation](https://github.com/kekeke29341/RecordConversation)
+- その他: [Modeling_cancer_stochastic-process](https://github.com/kekeke29341/Modeling_cancer_stochastic-process)、[RecordConversation](https://github.com/kekeke29341/RecordConversation)
 
 ## フォーク
 
