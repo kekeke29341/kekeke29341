@@ -12,9 +12,9 @@
 
 | リポジトリ | 内容 |
 |---|---|
-| [biospatial-os](https://github.com/kekeke29341/biospatial-os) | RGB-D 知覚とロボット操作のシミュレーション基盤（PyBullet / MuJoCo / Isaac Sim、模倣学習、監査ログ、ROS 2 向けインターフェース設計）。公開版 |
-| [robot_arms](https://github.com/kekeke29341/robot_arms) | USB ロボットアームの制御（プロトコル、トランスポート、シミュレータ、CLI、テスト） |
-| [DQN_surgery_operation](https://github.com/kekeke29341/DQN_surgery_operation) | 離散関節アクションのアーム到達タスクを DQN で学習する参照実装（NumPy） |
+| [biospatial-os](https://github.com/kekeke29341/biospatial-os) | RGB-D 知覚とロボット操作のシミュレーション基盤（PyBullet / MuJoCo / Isaac Sim、模倣学習の比較ベンチ、注意ベースの VLA 参照実装、Pub/Sub バスと複数センサー時刻同期、監査ログ、ROS 2 向けインターフェース設計）。公開版 |
+| [robot_arms](https://github.com/kekeke29341/robot_arms) | USB ロボットアームの制御（プロトコル、トランスポート差し替え、近似運動学・解析ヤコビアン・DLS IK・軌道計画、JSONL セッション、CLI、テスト） |
+| [DQN_surgery_operation](https://github.com/kekeke29341/DQN_surgery_operation) | 離散関節アクションのアーム到達タスクを DQN / Double DQN で学習する参照実装と 3 シード比較ベンチ（NumPy） |
 
 ### MLOps・データパイプライン
 
