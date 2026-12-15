@@ -8,6 +8,19 @@
 
 自分で書いたものです。2014–2017 年の研究コードは、当時の実験の記録として残しています。本番システムとしては保守していません。カルテを扱うリポジトリの中身は、各 README にあるとおり模擬データです。
 
+### 論文
+
+論文ごとのリポジトリです。論文 PDF（ワークショップ論文 4 本は LaTeX 原稿付き）と、手法を読み解くための参照実装・テストを置いています。参照実装は合成データで動くもので、論文の実験データや数値の再現ではありません。
+
+| リポジトリ | 内容 |
+|---|---|
+| [paper-oneshot-tumor-heterogeneity](https://github.com/kekeke29341/paper-oneshot-tumor-heterogeneity) | ICML 2017 Workshop「Predicting Cancer Heterogeneity from One-shot Biopsy」（2026 年改訂版） |
+| [paper-cancer-heterogeneity-flow](https://github.com/kekeke29341/paper-cancer-heterogeneity-flow) | ICML 2017 Workshop「Visualizing Cancer Heterogeneity with Dynamic Flow」（2026 年改訂版） |
+| [paper-brain-metastasis-rnaseq](https://github.com/kekeke29341/paper-brain-metastasis-rnaseq) | BioMed Research International 2017、脳転移モデルの RNA-seq 解析 |
+| [paper-clinical-text-from-conversation](https://github.com/kekeke29341/paper-clinical-text-from-conversation) | NIPS 2016 Workshop「Generating Clinical Texts from Conversation」（2026 年改訂版） |
+| [paper-hepatorenal-syndrome-emr](https://github.com/kekeke29341/paper-hepatorenal-syndrome-emr) | NIPS 2015 Clinical Workshop「Early Detection of Hepatorenal Syndrome from Medical Records」（2026 年改訂版） |
+| [paper-radiology-report-word2vec](https://github.com/kekeke29341/paper-radiology-report-word2vec) | Word2vec の放射線科検査報告書への応用（JAMI 2014）の KAKEN 報告書 |
+
 ### アプリケーション
 
 | リポジトリ | 内容 |
